@@ -1,0 +1,626 @@
+{
+  "summary": {
+    "as_of": "2026-12-14",
+    "total_seats": 50,
+    "unused": 19,
+    "rarely_used": 12,
+    "active": 13,
+    "excluded": 6,
+    "nudged": 5,
+    "reclaimable_monthly_usd": 1080
+  },
+  "seats": [
+    {
+      "seat_id": "S001",
+      "bucket": "active",
+      "active_days_30d": 10,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "multi_seat_all_3_vendors"
+      ]
+    },
+    {
+      "seat_id": "S002",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "multi_seat_all_3_vendors",
+        "email_mismatch_same_person"
+      ]
+    },
+    {
+      "seat_id": "S003",
+      "bucket": "rarely_used",
+      "active_days_30d": 2,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "multi_seat_all_3_vendors",
+        "email_mismatch_same_person"
+      ]
+    },
+    {
+      "seat_id": "S004",
+      "bucket": "active",
+      "active_days_30d": 6,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 60,
+      "cases": [
+        "multi_seat"
+      ]
+    },
+    {
+      "seat_id": "S005",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "multi_seat",
+        "login_only"
+      ]
+    },
+    {
+      "seat_id": "S006",
+      "bucket": "active",
+      "active_days_30d": 8,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "multi_seat"
+      ]
+    },
+    {
+      "seat_id": "S007",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 60,
+      "cases": [
+        "multi_seat",
+        "stale_activity_older_than_30d"
+      ]
+    },
+    {
+      "seat_id": "S008",
+      "bucket": "rarely_used",
+      "active_days_30d": 3,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "multi_seat",
+        "boundary_3_days_rarely",
+        "non_ascii_name"
+      ]
+    },
+    {
+      "seat_id": "S009",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "nudged",
+      "excluded_reason": null,
+      "days_since_nudge": 14,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "multi_seat",
+        "nudged_14d"
+      ]
+    },
+    {
+      "seat_id": "S010",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "login_only",
+        "vendor_spelling",
+        "non_ascii_name"
+      ]
+    },
+    {
+      "seat_id": "S011",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "nudged",
+      "excluded_reason": null,
+      "days_since_nudge": 30,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "nudged_25plus_d",
+        "vendor_casing"
+      ]
+    },
+    {
+      "seat_id": "S012",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "nudged",
+      "excluded_reason": null,
+      "days_since_nudge": 1,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "nudged_1d"
+      ]
+    },
+    {
+      "seat_id": "S013",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "missing_department",
+        "vendor_trailing_space"
+      ]
+    },
+    {
+      "seat_id": "S014",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "cost_as_string"
+      ]
+    },
+    {
+      "seat_id": "S015",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 60,
+      "cases": [
+        "cost_missing_uses_list_price"
+      ]
+    },
+    {
+      "seat_id": "S016",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "login_only"
+      ]
+    },
+    {
+      "seat_id": "S017",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "stale_activity_older_than_30d",
+        "boundary_day_30_outside_window"
+      ]
+    },
+    {
+      "seat_id": "S018",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "activity_in_future"
+      ]
+    },
+    {
+      "seat_id": "S019",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "login_only",
+        "name_extra_spaces"
+      ]
+    },
+    {
+      "seat_id": "S020",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 60,
+      "cases": [
+        "on_leave_null",
+        "department_null"
+      ]
+    },
+    {
+      "seat_id": "S021",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "nudged",
+      "excluded_reason": null,
+      "days_since_nudge": 7,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "on_leave_empty_string",
+        "nudged_7d",
+        "non_ascii_name"
+      ]
+    },
+    {
+      "seat_id": "S022",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "department_empty_string"
+      ]
+    },
+    {
+      "seat_id": "S023",
+      "bucket": "rarely_used",
+      "active_days_30d": 1,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "accepted_suggestions_only"
+      ]
+    },
+    {
+      "seat_id": "S024",
+      "bucket": "rarely_used",
+      "active_days_30d": 1,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": []
+    },
+    {
+      "seat_id": "S025",
+      "bucket": "rarely_used",
+      "active_days_30d": 2,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "duplicate_activity_day"
+      ]
+    },
+    {
+      "seat_id": "S026",
+      "bucket": "rarely_used",
+      "active_days_30d": 3,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 60,
+      "cases": [
+        "logins_do_not_add_active_days"
+      ]
+    },
+    {
+      "seat_id": "S027",
+      "bucket": "rarely_used",
+      "active_days_30d": 2,
+      "section": "nudged",
+      "excluded_reason": null,
+      "days_since_nudge": 7,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "nudged_7d"
+      ]
+    },
+    {
+      "seat_id": "S028",
+      "bucket": "rarely_used",
+      "active_days_30d": 1,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "boundary_day_29_inside_window"
+      ]
+    },
+    {
+      "seat_id": "S029",
+      "bucket": "rarely_used",
+      "active_days_30d": 3,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": []
+    },
+    {
+      "seat_id": "S030",
+      "bucket": "rarely_used",
+      "active_days_30d": 2,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "non_ascii_name"
+      ]
+    },
+    {
+      "seat_id": "S031",
+      "bucket": "rarely_used",
+      "active_days_30d": 1,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 60,
+      "cases": [
+        "cost_as_string"
+      ]
+    },
+    {
+      "seat_id": "S032",
+      "bucket": "rarely_used",
+      "active_days_30d": 3,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "duplicate_activity_day",
+        "dedupe_keeps_3_not_4"
+      ]
+    },
+    {
+      "seat_id": "S033",
+      "bucket": "active",
+      "active_days_30d": 4,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "boundary_4_days_active"
+      ]
+    },
+    {
+      "seat_id": "S034",
+      "bucket": "active",
+      "active_days_30d": 15,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "vendor_casing"
+      ]
+    },
+    {
+      "seat_id": "S035",
+      "bucket": "active",
+      "active_days_30d": 20,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": []
+    },
+    {
+      "seat_id": "S036",
+      "bucket": "active",
+      "active_days_30d": 5,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "accepted_suggestions_only"
+      ]
+    },
+    {
+      "seat_id": "S037",
+      "bucket": "active",
+      "active_days_30d": 7,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": 25,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "nudged_25plus_d",
+        "active_after_nudge"
+      ]
+    },
+    {
+      "seat_id": "S038",
+      "bucket": "active",
+      "active_days_30d": 12,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 60,
+      "cases": []
+    },
+    {
+      "seat_id": "S039",
+      "bucket": "active",
+      "active_days_30d": 9,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 60,
+      "cases": []
+    },
+    {
+      "seat_id": "S040",
+      "bucket": "active",
+      "active_days_30d": 4,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "boundary_4_days_active",
+        "today_counts"
+      ]
+    },
+    {
+      "seat_id": "S041",
+      "bucket": "active",
+      "active_days_30d": 18,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": []
+    },
+    {
+      "seat_id": "S042",
+      "bucket": "active",
+      "active_days_30d": 6,
+      "section": "active",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": []
+    },
+    {
+      "seat_id": "S043",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "excluded",
+      "excluded_reason": "new_joiner",
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "new_joiner",
+        "new_joiner_unused"
+      ]
+    },
+    {
+      "seat_id": "S044",
+      "bucket": "rarely_used",
+      "active_days_30d": 2,
+      "section": "excluded",
+      "excluded_reason": "new_joiner",
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "new_joiner",
+        "activity_before_start_date"
+      ]
+    },
+    {
+      "seat_id": "S045",
+      "bucket": "active",
+      "active_days_30d": 4,
+      "section": "excluded",
+      "excluded_reason": "new_joiner",
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "new_joiner"
+      ]
+    },
+    {
+      "seat_id": "S046",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "boundary_start_exactly_30d_not_new_joiner"
+      ]
+    },
+    {
+      "seat_id": "S047",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "excluded",
+      "excluded_reason": "on_leave",
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "on_leave",
+        "on_leave_unused"
+      ]
+    },
+    {
+      "seat_id": "S048",
+      "bucket": "rarely_used",
+      "active_days_30d": 1,
+      "section": "excluded",
+      "excluded_reason": "on_leave",
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "on_leave",
+        "on_leave_as_text"
+      ]
+    },
+    {
+      "seat_id": "S049",
+      "bucket": "active",
+      "active_days_30d": 5,
+      "section": "excluded",
+      "excluded_reason": "on_leave",
+      "days_since_nudge": 14,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "on_leave",
+        "nudged_14d",
+        "excluded_wins_over_nudged"
+      ]
+    },
+    {
+      "seat_id": "S050",
+      "bucket": "unused",
+      "active_days_30d": 0,
+      "section": "action",
+      "excluded_reason": null,
+      "days_since_nudge": null,
+      "monthly_cost_usd": 30,
+      "cases": [
+        "login_only",
+        "on_leave_missing"
+      ]
+    }
+  ]
+}

@@ -6,7 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "data:generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generate-seats.ts",
+    "data:seed": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --env-file=.env.local scripts/seed-seats.ts",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test 'tests/**/*.test.ts'",
+    "data:verify": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --env-file=.env.local scripts/verify-db.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

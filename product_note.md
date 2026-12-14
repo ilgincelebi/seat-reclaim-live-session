@@ -1,0 +1,104 @@
+# Product Note — Seat Reclaim
+
+_Living document. Updated as decisions are made during solution discovery._
+
+## User
+
+**Maya, Head of IT** at a 1,200-person company.
+- Senior enough to get the tough questions, not technical enough to read logs, short on time.
+- Company bought **1,400 AI licenses** across Claude, OpenAI and Copilot. Some people hold more than one.
+- **Renewal is in 3 months.**
+- CFO asked her to cut anything that isn't earning its keep.
+- Has **~15 minutes a week** for this.
+
+> "I'm paying for 1,400 AI licenses and I'd bet a third of them haven't been touched in a month. Just tell me whose, and what to do about it."
+
+## Jobs to be done
+
+- See the idle seats
+- Take action on the idle seats
+- Defend the money spent to the CFO
+- Make the right decision on seat count at renewal
+
+## Pains & fears
+
+**Pains**
+- Can't see which seats are unused
+- Vendor login data doesn't mean much — a login isn't real use
+- Can't take action on unused seats
+
+**Fears**
+- Reclaiming a seat from the wrong person
+
+## Goals
+
+- Decide on seats, reclaim seats
+- Save money on unused seats
+
+## Success metrics
+
+- **Leading:** money saved; unused seats reclaimed
+- **Lagging (vendor side):** retention and renewal of the vendor account
+
+## Non-goals
+
+- Going into vendor APIs to take action there
+
+---
+
+## Decisions
+
+### 1. Meaning of "unused" — usage buckets
+- **Window:** last 30 days
+- **Buckets** (by active days in the window):
+  - **Unused** — 0 active days
+  - **Rarely used** — 1–3 active days
+  - **Active** — 4+ active days
+- Same threshold for all vendors (no per-vendor tuning).
+- **Active day** = a day with at least **one real request**: a prompt sent, or a suggested prompt accepted. Logins alone don't count.
+
+### 2. Excluded seats
+- **New joiners** (< 30 days) and **people on leave** are visible but **greyed out, no actions**.
+
+### 3. Actions
+- **Nudge** and **Reclaim** are **independent** — Maya can reclaim without nudging first.
+- Each row shows **"Nudged X days ago"**.
+- Nudged seats move out of the main list into a **separate "Nudged" section** below it, sorted by days since nudge (oldest first).
+
+### 4. Homepage layout (top → bottom) — "Money first"
+1. **Headline:** "$X/month in Unused + Rarely used seats"
+2. **Bucket counts:** Unused / Rarely used / Active
+3. **Action list:** Unused first, then Rarely used
+4. **Nudged section**
+5. **Excluded** (greyed out)
+- Header kept compact so the list starts above the fold.
+
+---
+
+## What I will build (first cut)
+
+- Homepage as above, with 30-day usage buckets across Claude, OpenAI, Copilot
+- Nudge and Reclaim actions per seat, with "days since nudge"
+- Nudged section and greyed-out Excluded section
+
+## Left out (for now)
+
+- 90-day window / trend arrows
+- Per-vendor thresholds
+- Team usage medians / team context
+- Nudge → wait → auto-resurface ("ready to reclaim") logic
+- Vendor API actions (non-goal)
+
+## Rule details (confirmed 2026-12-14)
+
+- **30-day window** = today plus the 29 days before it. Activity from 30 days ago is outside.
+- **New joiner** = employed fewer than 30 days. Day 30 is no longer a new joiner.
+- **On leave + new joiner** → the reason shown is "on leave".
+- **Excluded beats Nudged:** a nudged person who goes on leave moves to Excluded.
+- **Nudged, then became Active** → leaves the Nudged section and is flagged "active since nudge".
+- **Missing cost** → the vendor/plan list price is used and marked as estimated. Missing `on_leave` → treated as not on leave.
+- **$ headline** includes nudged seats (they still cost money) but not excluded ones.
+
+## Open questions
+
+- Multi-seat holders: one row per person or per seat?

@@ -1,0 +1,1912 @@
+[
+  {
+    "seat_id": "S001",
+    "person_name": "Amara Okafor",
+    "email": "amara.okafor@example.com",
+    "department": "Marketing",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-12",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-30",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-28",
+        "prompts": 6,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-26",
+        "prompts": 7,
+        "accepted_suggestions": 1,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S002",
+    "person_name": "Amara Okafor",
+    "email": " Amara.Okafor@example.com",
+    "department": "Marketing",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S003",
+    "person_name": "Amara Okafor",
+    "email": "AMARA.OKAFOR@EXAMPLE.COM ",
+    "department": "Marketing",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-11",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-27",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S004",
+    "person_name": "Lukas Brandt",
+    "email": "lukas.brandt@example.com",
+    "department": "Engineering",
+    "vendor": "OpenAI",
+    "plan": "enterprise",
+    "monthly_cost_usd": 60,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-28",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-24",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S005",
+    "person_name": "Lukas Brandt",
+    "email": "lukas.brandt@example.com",
+    "department": "Engineering",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-13",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-05",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-11-29",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-11-22",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S006",
+    "person_name": "Priya Raman",
+    "email": "priya.raman@example.com",
+    "department": "Finance",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-11",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-05",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-29",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-26",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-23",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S007",
+    "person_name": "Priya Raman",
+    "email": "priya.raman@example.com",
+    "department": "Finance",
+    "vendor": "Claude",
+    "plan": "enterprise",
+    "monthly_cost_usd": 60,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-11-04",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-10-27",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-10-20",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-10-14",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S008",
+    "person_name": "Mateo García",
+    "email": "mateo.garcia@example.com",
+    "department": "Sales",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-12",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-03",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-24",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S009",
+    "person_name": "Mateo García",
+    "email": "mateo.garcia@example.com",
+    "department": "Sales",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": "2026-11-30T09:30:00Z",
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S010",
+    "person_name": "Zoë Whitfield",
+    "email": "zoe.whitfield@example.com",
+    "department": "Design",
+    "vendor": "Open AI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-12",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-01",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S011",
+    "person_name": "Hannah Lindqvist",
+    "email": "hannah.lindqvist@example.com",
+    "department": "Legal",
+    "vendor": "copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": "2026-11-14T09:30:00Z",
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S012",
+    "person_name": "Omar Haddad",
+    "email": "omar.haddad@example.com",
+    "department": "Operations",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": "2026-12-13T09:30:00Z",
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S013",
+    "person_name": "Grace Mbeki",
+    "email": "grace.mbeki@example.com",
+    "vendor": "claude ",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S014",
+    "person_name": "Felix Navarro",
+    "email": "felix.navarro@example.com",
+    "department": "Support",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": "30",
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S015",
+    "person_name": "Ines Carvalho",
+    "email": "ines.carvalho@example.com",
+    "department": "HR",
+    "vendor": "Claude",
+    "plan": "enterprise",
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S016",
+    "person_name": "Ravi Shankar",
+    "email": "ravi.shankar@example.com",
+    "department": "Engineering",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-11",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-07",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-11-30",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-11-23",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S017",
+    "person_name": "Sofia Rossi",
+    "email": "sofia.rossi@example.com",
+    "department": "Marketing",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-11-14",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-11",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S018",
+    "person_name": "Tomasz Kowalski",
+    "email": "tomasz.kowalski@example.com",
+    "department": "Engineering",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-20",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S019",
+    "person_name": "  Daniel   Kim ",
+    "email": "daniel.kim@example.com",
+    "department": "Sales",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-09",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-11-25",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S020",
+    "person_name": "Leila Farahani",
+    "email": "leila.farahani@example.com",
+    "department": null,
+    "vendor": "OpenAI",
+    "plan": "enterprise",
+    "monthly_cost_usd": 60,
+    "start_date": "2024-03-01",
+    "on_leave": null,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S021",
+    "person_name": "Noah Bergström",
+    "email": "noah.bergstrom@example.com",
+    "department": "Finance",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": "",
+    "activity": [],
+    "last_nudged_at": "2026-12-07T09:30:00Z",
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S022",
+    "person_name": "Chloe Dubois",
+    "email": "chloe.dubois@example.com",
+    "department": "",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S023",
+    "person_name": "Kenji Watanabe",
+    "email": "kenji.watanabe@example.com",
+    "department": "Engineering",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-08",
+        "prompts": 0,
+        "accepted_suggestions": 1,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S024",
+    "person_name": "Aisha Bello",
+    "email": "aisha.bello@example.com",
+    "department": "Support",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-05",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S025",
+    "person_name": "Liam O'Connor",
+    "email": "liam.oconnor@example.com",
+    "department": "Operations",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-10",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-26",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S026",
+    "person_name": "Elena Petrova",
+    "email": "elena.petrova@example.com",
+    "department": "Legal",
+    "vendor": "Claude",
+    "plan": "enterprise",
+    "monthly_cost_usd": 60,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-13",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-28",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-12",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-11",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-09",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S027",
+    "person_name": "Samuel Adeyemi",
+    "email": "samuel.adeyemi@example.com",
+    "department": "Sales",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-02",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-24",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": "2026-12-07T09:30:00Z",
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S028",
+    "person_name": "Maya Goldberg",
+    "email": "maya.goldberg@example.com",
+    "department": "Product",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-11-15",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S029",
+    "person_name": "Arjun Mehta",
+    "email": "arjun.mehta@example.com",
+    "department": "Engineering",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-11",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-20",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S030",
+    "person_name": "José Martínez",
+    "email": "jose.martinez@example.com",
+    "department": "Design",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-07",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-23",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S031",
+    "person_name": "Freya Nilsen",
+    "email": "freya.nilsen@example.com",
+    "department": "Product",
+    "vendor": "Claude",
+    "plan": "enterprise",
+    "monthly_cost_usd": "60",
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-11-30",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S032",
+    "person_name": "Marcus Webb",
+    "email": "marcus.webb@example.com",
+    "department": "Operations",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-12",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-05",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-05",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-21",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S033",
+    "person_name": "Yuki Tanaka",
+    "email": "yuki.tanaka@example.com",
+    "department": "Engineering",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-13",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-29",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-22",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S034",
+    "person_name": "Olivia Hart",
+    "email": "olivia.hart@example.com",
+    "department": "Marketing",
+    "vendor": "CLAUDE",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-13",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-12",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-11",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-09",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-07",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 6,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-05",
+        "prompts": 7,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-03",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-01",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-30",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S035",
+    "person_name": "Ethan Clarke",
+    "email": "ethan.clarke@example.com",
+    "department": "Engineering",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-13",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-12",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-11",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-09",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-07",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 6,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-05",
+        "prompts": 7,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-03",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-01",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-30",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-29",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-28",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-27",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-26",
+        "prompts": 6,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-25",
+        "prompts": 7,
+        "accepted_suggestions": 1,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S036",
+    "person_name": "Nadia Rahman",
+    "email": "nadia.rahman@example.com",
+    "department": "Engineering",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 0,
+        "accepted_suggestions": 2,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-09",
+        "prompts": 0,
+        "accepted_suggestions": 2,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 0,
+        "accepted_suggestions": 2,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-29",
+        "prompts": 0,
+        "accepted_suggestions": 2,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-24",
+        "prompts": 0,
+        "accepted_suggestions": 2,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S037",
+    "person_name": "Gabriel Costa",
+    "email": "gabriel.costa@example.com",
+    "department": "Sales",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-12",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-29",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-25",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-23",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-21",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": "2026-11-19T09:30:00Z",
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S038",
+    "person_name": "Hiro Sato",
+    "email": "hiro.sato@example.com",
+    "department": "Data",
+    "vendor": "Claude",
+    "plan": "enterprise",
+    "monthly_cost_usd": 60,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-12",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-30",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-28",
+        "prompts": 6,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-26",
+        "prompts": 7,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-24",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-22",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S039",
+    "person_name": "Isabelle Laurent",
+    "email": "isabelle.laurent@example.com",
+    "department": "Finance",
+    "vendor": "OpenAI",
+    "plan": "enterprise",
+    "monthly_cost_usd": 60,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-11",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-05",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-29",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-26",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-23",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-20",
+        "prompts": 6,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S040",
+    "person_name": "Kwame Asante",
+    "email": "kwame.asante@example.com",
+    "department": "Data",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-09",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-03",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-17",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-10-30",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-10-15",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S041",
+    "person_name": "Mei Chen",
+    "email": "mei.chen@example.com",
+    "department": "Product",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-13",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-12",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-11",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-09",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-08",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-07",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 6,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-05",
+        "prompts": 7,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-04",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-03",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-01",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-30",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-29",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-28",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-27",
+        "prompts": 5,
+        "accepted_suggestions": 1,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S042",
+    "person_name": "Rafael Mendes",
+    "email": "rafael.mendes@example.com",
+    "department": "Support",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 3,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 4,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 5,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 6,
+        "accepted_suggestions": 1,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-28",
+        "prompts": 7,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-24",
+        "prompts": 3,
+        "accepted_suggestions": 1,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S043",
+    "person_name": "Ava Thompson",
+    "email": "ava.thompson@example.com",
+    "department": "Marketing",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2026-12-04",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S044",
+    "person_name": "Diego Herrera",
+    "email": "diego.herrera@example.com",
+    "department": "Sales",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2026-11-24",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-11-19",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-02",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S045",
+    "person_name": "Lena Fischer",
+    "email": "lena.fischer@example.com",
+    "department": "Engineering",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2026-12-09",
+    "on_leave": false,
+    "activity": [
+      {
+        "date": "2026-12-14",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-13",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-12",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-12-10",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S046",
+    "person_name": "Oscar Lund",
+    "email": "oscar.lund@example.com",
+    "department": "Operations",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2026-11-14",
+    "on_leave": false,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S047",
+    "person_name": "Fatima Zahra",
+    "email": "fatima.zahra@example.com",
+    "department": "HR",
+    "vendor": "OpenAI",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": true,
+    "activity": [],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S048",
+    "person_name": "Ben Carter",
+    "email": "ben.carter@example.com",
+    "department": "Legal",
+    "vendor": "Claude",
+    "plan": "team",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": "yes",
+    "activity": [
+      {
+        "date": "2026-11-18",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S049",
+    "person_name": "Chiara Bianchi",
+    "email": "chiara.bianchi@example.com",
+    "department": "Design",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "on_leave": true,
+    "activity": [
+      {
+        "date": "2026-11-24",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-22",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-20",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-17",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      },
+      {
+        "date": "2026-11-16",
+        "prompts": 4,
+        "accepted_suggestions": 0,
+        "logins": 1
+      }
+    ],
+    "last_nudged_at": "2026-11-30T09:30:00Z",
+    "reclaimed_at": null
+  },
+  {
+    "seat_id": "S050",
+    "person_name": "Patrick Murphy",
+    "email": "patrick.murphy@example.com",
+    "department": "Support",
+    "vendor": "Copilot",
+    "plan": "m365",
+    "monthly_cost_usd": 30,
+    "start_date": "2024-03-01",
+    "activity": [
+      {
+        "date": "2026-12-13",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      },
+      {
+        "date": "2026-12-06",
+        "prompts": 0,
+        "accepted_suggestions": 0,
+        "logins": 2
+      }
+    ],
+    "last_nudged_at": null,
+    "reclaimed_at": null
+  }
+]
