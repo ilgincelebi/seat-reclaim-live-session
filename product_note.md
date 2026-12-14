@@ -110,7 +110,7 @@ _Living document. Updated as decisions are made during solution discovery._
 - **Reclaimed seats leave the page and every total.** The $ headline drops by that seat's cost.
 - **Action log:** every Nudge, Reclaim and Undo is recorded with seat and time. It's the evidence for "we warned them" and for the CFO conversation. There's no screen for it yet.
 - **"Nudged X days ago" counts from the real date**, so nudges age day by day. Usage buckets stay as of the data snapshot (14 Dec 2026).
-- **Access:** only signed-in members of the Vercel team can open the app. There's no in-app login yet.
+- **Access: public.** Anyone with the link can open the demo and act on it. It's sample data only, and `npm run data:seed` resets it. If strangers keep messing it up, the next step is a nightly reset. Login and roles are still left out.
 - **If a save fails,** the screen goes back to how it was and says so plainly.
 
 ## Open questions

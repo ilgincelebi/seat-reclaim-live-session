@@ -175,7 +175,7 @@ Slice A gave us `public.seats` in Supabase: 50 seats already bucketed by `lib/se
 _Status: built and deployed 2026-12-14. Approved with Vercel Authentication, real-date nudge ageing, and the `seat_actions` log._
 
 **Build notes**
-- Vercel's "standard" protection left the main production URL (`seat-reclaim-live-session.vercel.app`) **open to anyone**. Protection is now set to **all deployments**, and a signed-out request is redirected to the Vercel login.
+- **Access changed after build (2026-12-14):** the site is now **public**, with Vercel Authentication off, so anyone with the link can try the demo. The data is fictional sample data. Anyone can nudge or reclaim, so run `npm run data:seed` before a demo. A nightly reset can be added later if needed.
 - Undo on a seat whose reclaim never saved is a harmless no-op, so a slow network can't lose a seat.
 - If the log write fails, the seat change is reverted, so `seats` and `seat_actions` never disagree.
 - Save errors appear in the fixed bottom bar next to Undo, so Maya sees them wherever she has scrolled.
@@ -217,6 +217,6 @@ Slice B gave Maya a complete homepage, but Nudge and Reclaim are lost on refresh
 - [ ] A forced save failure rolls the screen back and shows a plain error
 - [ ] Unit tests cover the new `reclaimed` rule and the action logic; `npm test`, `tsc`, `eslint` and `npm run build` all pass
 - [ ] Deployed: the production URL loads on a phone, and the numbers match Supabase
-- [ ] The production URL **can't** be opened in a private window that isn't signed in (protection is on)
+- [x] Changed by decision: the production URL is **public** and opens in a signed-out private window
 - [ ] No secret in the browser bundle or the repo; `npm run data:seed` resets the demo
 - [ ] `git status` is clean of `.env*`; commit and push only after approval
