@@ -171,4 +171,45 @@ Slice A gave us `public.seats` in Supabase: 50 seats already bucketed by `lib/se
 - [ ] `git status` shows no `.env*` or key files; commit and push only after approval
 
 ## Slice C — Deploy, with actions saved
-_Prompt to be written after Slice B is done._
+
+_Status: prompt drafted, waiting for approval._
+
+### Context
+Slice B gave Maya a complete homepage, but Nudge and Reclaim are lost on refresh and it only runs on a laptop. Slice C makes her actions stick and puts the page on a URL she can open on her phone. The Vercel project `seat-reclaim-live-session` is already linked, and Supabase already holds the 50 seats. Once it's deployed, a public URL with a working Reclaim button is a real risk, so access must be protected.
+
+### Task (requirements)
+
+**Saving actions**
+- Nudge, Reclaim and Undo become **Server Actions** that write to Supabase with the server key. The key never reaches the browser.
+- Write to the seat's `last_nudged_at` / `reclaimed_at`, then **re-run `lib/seat-rules.ts`** on the row and store the new `bucket` / `section` / `days_since_nudge`. The rule stays the single source of truth.
+- **Reclaimed seats** get a new section, `reclaimed`. They leave the page and the totals, and the `seat_summary` view excludes them.
+- **Action log:** a new `seat_actions` table (seat, action, timestamp) records every Nudge, Reclaim and Undo. It's the evidence behind "we warned them," and the basis for the CFO conversation later.
+- **Optimistic UI:** the screen updates immediately. If the save fails, the change is rolled back and a plain message says what happened ("Couldn't save the reclaim for Amara Okafor. Check your connection and try again.").
+- **Undo** within 5 seconds clears `reclaimed_at` and logs an `undo` action.
+- **Days since nudge** is counted from the real current date when the page loads, so "Nudged today" becomes "Nudged 3 days ago" over time. Usage buckets stay as of the data snapshot (14 Dec 2026), because the sample data doesn't change.
+
+**Protecting access**
+- Turn on **Vercel Deployment Protection (Vercel Authentication)**, so only signed-in members of your Vercel team can open the deployed URL. No login code is needed in the app.
+
+**Deploy**
+- Set `SUPABASE_URL` and `SUPABASE_SECRET_KEY` as Vercel environment variables (Production and Preview).
+- Deploy `main` to Vercel production.
+- `npm run data:seed` still resets the demo to the original 50 seats, including clearing the action log.
+
+### Left out
+- In-app login, roles, or multiple admins (Vercel protection covers the prototype)
+- Actually sending nudges (email or Slack), or calling vendor APIs (non-goal)
+- A screen for the action log, or a CFO report (data is captured; UI later)
+- Live vendor data, scheduled refreshes, or moving the data date forward
+- A custom domain
+
+### Done check
+- [ ] Nudge → refresh → the seat is still in Nudged as "Nudged today", and `seats` plus `seat_actions` in Supabase show it
+- [ ] Reclaim → refresh → the seat is gone, the headline is lower, `seat_summary` matches, and `seat_actions` has the reclaim
+- [ ] Undo → refresh → the seat is back and the log shows `undo`
+- [ ] A forced save failure rolls the screen back and shows a plain error
+- [ ] Unit tests cover the new `reclaimed` rule and the action logic; `npm test`, `tsc`, `eslint` and `npm run build` all pass
+- [ ] Deployed: the production URL loads on a phone, and the numbers match Supabase
+- [ ] The production URL **can't** be opened in a private window that isn't signed in (protection is on)
+- [ ] No secret in the browser bundle or the repo; `npm run data:seed` resets the demo
+- [ ] `git status` is clean of `.env*`; commit and push only after approval
