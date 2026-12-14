@@ -89,6 +89,12 @@ _Living document. Updated as decisions are made during solution discovery._
 - Nudge → wait → auto-resurface ("ready to reclaim") logic
 - Vendor API actions (non-goal)
 
+### 5. Seat rows and Reclaim safety
+- **People with more than one seat:** one row per seat, with a small "+N other seats" hint on the person.
+- **Reclaim** has a confirm step ("Reclaim Claude seat from Amara Okafor? Saves $30/month.") and a ~5-second **Undo**. **Nudge** is instant, with no confirm.
+- Active seats aren't listed, only counted in their tile. Tapping a bucket tile filters the action list.
+- Action list order: Unused → Rarely used, then highest $/month first, then name A→Z.
+
 ## Rule details (confirmed 2026-12-14)
 
 - **30-day window** = today plus the 29 days before it. Activity from 30 days ago is outside.
@@ -101,4 +107,3 @@ _Living document. Updated as decisions are made during solution discovery._
 
 ## Open questions
 
-- Multi-seat holders: one row per person or per seat?

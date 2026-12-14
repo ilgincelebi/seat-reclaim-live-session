@@ -101,7 +101,74 @@ Create `data/seats.json` (raw, messy) and `data/README.md` (what's in it and why
 ---
 
 ## Slice B — Local build, complete UI
-_Prompt to be written after Slice A is done._
+
+_Status: built 2026-12-14. Approved with the one-row-per-seat and Reclaim confirm + Undo defaults._
+
+**Build notes (choices made while building; change them if you disagree):**
+- The **Active tile isn't tappable**. Active seats aren't listed, so filtering to them would show an empty list. It's shown greyed, with "Active seats need no action."
+- In the Reclaim confirm, **focus starts on "Keep seat"**, the safe choice, so pressing Enter by mistake doesn't reclaim.
+- Each row has a **30-day strip**: one cell per day, filled only on days of real use. This shows "a login isn't real use" visually.
+- Excluded rows are greyed with a tinted background and grey strip, but their text stays readable (WCAG AA).
+
+### Context
+Slice A gave us `public.seats` in Supabase: 50 seats already bucketed by `lib/seat-rules.ts`, plus the `public.seat_summary` view. Slice B builds the one screen Maya uses, running locally on that data. She has ~15 minutes a week and isn't technical, so the page must answer "whose, and what do I do?" at a glance, on her phone as well as her laptop. Nudge and Reclaim work on screen in this slice, but saving them to the database is Slice C.
+
+### Task (requirements)
+
+**Data**
+- The homepage is a Server Component that reads `public.seats` from Supabase on the server, using the existing `SUPABASE_URL` / `SUPABASE_SECRET_KEY`. The key never reaches the browser.
+- Use the stored `bucket`, `section` and cost values; don't re-derive them in the UI.
+- If Supabase is unreachable, show a plain-language error state rather than a crash.
+
+**Homepage, top → bottom (decision 4, "Money first")**
+1. **Headline:** "$1,080/month in Unused + Rarely used seats", with the as-of date underneath ("Based on the last 30 days, to 14 Dec 2026").
+2. **Bucket counts:** three tappable tiles (Unused 19 · Rarely used 12 · Active 13). Tapping one filters the action list to that bucket; tapping again clears the filter.
+3. **Action list:** Unused first, then Rarely used. Within each bucket, highest monthly cost first, then name A→Z.
+4. **Nudged section:** a heading with a count, sorted by days since nudge, oldest first. Each row shows "Nudged X days ago".
+5. **Excluded section:** greyed out, with the reason ("New joiner" / "On leave") and no action buttons.
+- Active seats aren't listed, only counted in the tile.
+
+**Seat row (card on mobile, table-like row on desktop)**
+- Person name, department (or "—"), vendor label (Claude / OpenAI / Copilot), plan, $/month ("est." if `cost_estimated`), active days in the last 30, last active date ("Never" if null).
+- Buttons: **Nudge** and **Reclaim**, independent of each other (decision 3).
+
+**Actions (on screen only; not saved until Slice C)**
+- **Nudge:** the row moves to the Nudged section as "Nudged today". Nudging an already-nudged seat resets it to today.
+- **Reclaim:** a confirm step ("Reclaim Claude seat from Amara Okafor? Saves $30/month."), then the row leaves the page and the headline and tiles update. An **Undo** link appears for ~5 seconds.
+- A page refresh resets everything to the database state. That's expected in this slice.
+
+**Design**
+- **Mobile-first:** designed at 375px wide, then scaled up to tablet and desktop. No horizontal scroll at 375px.
+- Tap targets at least 44px. Fully keyboard-usable, with visible focus. Colour isn't the only signal (bucket names are written out). Text contrast meets WCAG AA.
+- Calm, plain-language copy with no jargon ("seat", not "license entitlement").
+- Tailwind only; no new UI library unless agreed first.
+
+**Code**
+- Read the relevant Next.js 16 guides in `node_modules/next/dist/docs/` before writing code.
+- Keep any display logic (sorting, the money format, "X days ago") in small pure functions with unit tests next to the existing ones.
+
+**Open decisions for this slice (proposed defaults; confirm or change)**
+- People with more than one seat: **one row per seat**, plus a small "+2 other seats" hint on the person.
+- Reclaim gets a **confirm step and Undo**, to address the "wrong seat" fear. Nudge has no confirm.
+
+### Left out
+- Saving Nudge/Reclaim to Supabase, plus auth and deploy (Slice C)
+- Actually sending a nudge (email or Slack), or calling a vendor API (non-goal)
+- Search, a vendor filter, CSV export, team views, 90-day trends
+- Showing the `data_issues` flags (kept in the data for later)
+
+### Done check
+- [ ] `npm run dev` → `localhost:3000` shows the homepage built from Supabase data, top to bottom in the agreed order
+- [ ] Headline and tiles match `seat_summary`: $1,080 · 19 / 12 / 13. The Nudged section has 5, Excluded has 6, and the action list has 26 rows
+- [ ] The Nudged section is in order S011 (30d) → S009 (14d) → S021 / S027 (7d) → S012 (1d)
+- [ ] The 6 excluded seats are greyed out with their reasons and have no buttons
+- [ ] Nudge moves a row into Nudged as "today". Reclaim confirms, removes the row, lowers the headline by that seat's cost, and Undo restores it
+- [ ] Tapping a tile filters the action list, and tapping again clears it
+- [ ] At 375px there's no horizontal scroll and every button can be tapped. It also looks right at 768px and 1280px
+- [ ] Keyboard only: you can reach and use every button, with visible focus
+- [ ] No secret key in the browser bundle (search the built client JS for the key name and value)
+- [ ] `npm test`, `tsc`, `eslint` and `npm run build` all pass
+- [ ] `git status` shows no `.env*` or key files; commit and push only after approval
 
 ## Slice C — Deploy, with actions saved
 _Prompt to be written after Slice B is done._

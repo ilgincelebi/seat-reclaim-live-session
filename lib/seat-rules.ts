@@ -160,11 +160,11 @@ export function countActiveDays(
   activity: unknown,
   asOfDay: number,
   startDay: number | null,
-): { activeDays: number; lastActiveDay: number | null; issues: string[] } {
+): { activeDays: number; activeDayNumbers: number[]; lastActiveDay: number | null; issues: string[] } {
   const issues = new Set<string>();
   if (activity !== undefined && activity !== null && !Array.isArray(activity)) {
     issues.add("activity_not_a_list");
-    return { activeDays: 0, lastActiveDay: null, issues: [...issues] };
+    return { activeDays: 0, activeDayNumbers: [], lastActiveDay: null, issues: [...issues] };
   }
   const rows = (activity as RawActivity[] | null | undefined) ?? [];
   const windowStart = asOfDay - (WINDOW_DAYS - 1);
@@ -193,7 +193,25 @@ export function countActiveDays(
     if (lastActiveDay === null || day > lastActiveDay) lastActiveDay = day;
     if (day >= windowStart) activeDays.add(day);
   }
-  return { activeDays: activeDays.size, lastActiveDay, issues: [...issues] };
+  return {
+    activeDays: activeDays.size,
+    activeDayNumbers: [...activeDays].sort((a, b) => a - b),
+    lastActiveDay,
+    issues: [...issues],
+  };
+}
+
+/**
+ * 30 booleans, oldest day first (index 29 = asOf): true where the day was an active day.
+ * Used for the per-seat usage strip in the UI.
+ */
+export function activityStrip(activity: unknown, asOf: string, startDate: unknown): boolean[] {
+  const asOfDay = toDayNumber(asOf);
+  if (asOfDay === null) throw new Error(`Invalid asOf date: ${asOf}`);
+  const { activeDayNumbers } = countActiveDays(activity, asOfDay, toDayNumber(startDate));
+  const active = new Set(activeDayNumbers);
+  const windowStart = asOfDay - (WINDOW_DAYS - 1);
+  return Array.from({ length: WINDOW_DAYS }, (_, i) => active.has(windowStart + i));
 }
 
 export function evaluateSeat(raw: RawSeat, asOf: string): EvaluatedSeat {
