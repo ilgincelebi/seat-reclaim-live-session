@@ -3,7 +3,7 @@
 // Buckets/sections come from the database (computed by lib/seat-rules.ts); nothing here re-derives them.
 
 export type Bucket = "unused" | "rarely_used" | "active";
-export type Section = "action" | "nudged" | "active" | "excluded";
+export type Section = "action" | "nudged" | "active" | "excluded" | "reclaimed";
 
 export type UiSeat = {
   seat_id: string;
@@ -102,7 +102,8 @@ export type View = {
   otherSeats: Map<string, UiSeat["vendor"][]>; // seat_id → other vendors the same person holds
 };
 
-export function buildView(seats: UiSeat[], filter: BucketFilter): View {
+export function buildView(allSeats: UiSeat[], filter: BucketFilter): View {
+  const seats = allSeats.filter((s) => s.section !== "reclaimed"); // reclaimed seats leave the page and totals
   const live = seats.filter((s) => s.section !== "excluded");
   const counts: Record<Bucket, number> = { unused: 0, rarely_used: 0, active: 0 };
   for (const s of live) counts[s.bucket] += 1;
@@ -134,7 +135,12 @@ export function otherSeatsLabel(vendors: UiSeat["vendor"][] | undefined): string
   return `Also has ${names.length === 1 ? names[0] : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`}`;
 }
 
-// ---------- on-screen actions (saved in Slice C) ----------
+// ---------- on-screen actions (optimistic; saved by app/actions.ts) ----------
+
+/** Puts a seat back as it was (rollback after a failed save), or swaps in the saved version from the server. */
+export function replaceSeat(seats: UiSeat[], seat: UiSeat): UiSeat[] {
+  return seats.map((s) => (s.seat_id === seat.seat_id ? seat : s));
+}
 
 /** Nudge: action or nudged seats move to Nudged as "today". Other sections are left untouched. */
 export function nudge(seats: UiSeat[], seatId: string): UiSeat[] {

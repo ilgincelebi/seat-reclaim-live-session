@@ -10,7 +10,7 @@
 
 export type Vendor = "claude" | "openai" | "copilot";
 export type Bucket = "unused" | "rarely_used" | "active";
-export type Section = "action" | "nudged" | "active" | "excluded";
+export type Section = "action" | "nudged" | "active" | "excluded" | "reclaimed";
 export type ExcludedReason = "new_joiner" | "on_leave" | null;
 
 export const WINDOW_DAYS = 30;
@@ -214,9 +214,15 @@ export function activityStrip(activity: unknown, asOf: string, startDate: unknow
   return Array.from({ length: WINDOW_DAYS }, (_, i) => active.has(windowStart + i));
 }
 
-export function evaluateSeat(raw: RawSeat, asOf: string): EvaluatedSeat {
+/**
+ * Usage (buckets, exclusions) is measured as of `asOf`, the data snapshot date.
+ * Days since nudge is counted to `today` (the real date), so nudges age even while the snapshot is frozen.
+ */
+export function evaluateSeat(raw: RawSeat, asOf: string, today: string = asOf): EvaluatedSeat {
   const asOfDay = toDayNumber(asOf);
   if (asOfDay === null) throw new Error(`Invalid asOf date: ${asOf}`);
+  const todayDay = toDayNumber(today);
+  if (todayDay === null) throw new Error(`Invalid today date: ${today}`);
   const issues: string[] = [];
 
   const seat_id = normalizeText(raw.seat_id) ?? "";
@@ -269,7 +275,7 @@ export function evaluateSeat(raw: RawSeat, asOf: string): EvaluatedSeat {
   const bucket = bucketFor(activeDays);
 
   const nudgeDay = toDayNumber(raw.last_nudged_at);
-  const days_since_nudge = nudgeDay === null ? null : asOfDay - nudgeDay;
+  const days_since_nudge = nudgeDay === null ? null : Math.max(0, todayDay - nudgeDay);
   const active_since_nudge = nudgeDay !== null && lastActiveDay !== null && lastActiveDay > nudgeDay;
 
   const reclaimDay = toDayNumber(raw.reclaimed_at);
@@ -279,8 +285,10 @@ export function evaluateSeat(raw: RawSeat, asOf: string): EvaluatedSeat {
   if (on_leave) excluded_reason = "on_leave";
   else if (startDay !== null && asOfDay - startDay < NEW_JOINER_DAYS) excluded_reason = "new_joiner";
 
+  // Reclaimed wins over everything: the seat is gone, so it leaves every list and total.
   let section: Section;
-  if (excluded_reason) section = "excluded";
+  if (reclaimDay !== null) section = "reclaimed";
+  else if (excluded_reason) section = "excluded";
   else if (bucket === "active") section = "active";
   else if (nudgeDay !== null) section = "nudged";
   else section = "action";
@@ -321,7 +329,8 @@ export type Summary = {
   seats_with_estimated_cost: number;
 };
 
-export function summarize(seats: EvaluatedSeat[], asOf: string): Summary {
+export function summarize(allSeats: EvaluatedSeat[], asOf: string): Summary {
+  const seats = allSeats.filter((s) => s.section !== "reclaimed"); // reclaimed seats leave the totals
   const live = seats.filter((s) => s.section !== "excluded");
   const reclaimable = live.filter((s) => s.bucket !== "active");
   return {
@@ -335,4 +344,17 @@ export function summarize(seats: EvaluatedSeat[], asOf: string): Summary {
     reclaimable_monthly_usd: reclaimable.reduce((sum, s) => sum + (s.monthly_cost_usd ?? 0), 0),
     seats_with_estimated_cost: reclaimable.filter((s) => s.cost_estimated).length,
   };
+}
+
+/** Whole days from a nudge date to today (0 = today). Null when never nudged or unreadable. */
+export function daysSinceNudge(lastNudgedAt: unknown, today: string): number | null {
+  const n = toDayNumber(lastNudgedAt);
+  const t = toDayNumber(today);
+  if (n === null || t === null) return null;
+  return Math.max(0, t - n);
+}
+
+/** Today's date as YYYY-MM-DD in UTC. */
+export function todayIso(now: Date = new Date()): string {
+  return now.toISOString().slice(0, 10);
 }

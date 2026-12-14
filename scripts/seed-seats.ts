@@ -24,6 +24,10 @@ if (bad.length) {
   process.exit(1);
 }
 
+// Reset the demo: clear the action log first, then the seats (seat_actions references seats).
+const { error: logDelError } = await supabase.from("seat_actions").delete().gt("id", 0);
+if (logDelError) throw new Error(`action log delete failed: ${logDelError.message}`);
+
 const { error: delError } = await supabase.from("seats").delete().neq("seat_id", "");
 if (delError) throw new Error(`delete failed: ${delError.message}`);
 
@@ -33,6 +37,6 @@ if (insError) throw new Error(`insert failed: ${insError.message}`);
 const { data: dbSummary, error: sumError } = await supabase.from("seat_summary").select("*").single();
 if (sumError) throw new Error(`summary failed: ${sumError.message}`);
 
-console.log("Seeded", rows.length, "seats.");
+console.log("Seeded", rows.length, "seats. Action log cleared.");
 console.log("Local rule summary:", summarize(rows, AS_OF));
 console.log("Supabase summary:  ", dbSummary);

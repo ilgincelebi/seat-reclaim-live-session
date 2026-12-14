@@ -12,6 +12,8 @@ import {
   parseCost,
   toDayNumber,
   summarize,
+  daysSinceNudge,
+  todayIso,
   type RawSeat,
 } from "../lib/seat-rules.ts";
 
@@ -217,6 +219,33 @@ describe("evaluateSeat: sections and nudges", () => {
   });
 });
 
+describe("evaluateSeat: reclaimed and real-date nudges (Slice C)", () => {
+  test("reclaimed → reclaimed section", () => assert.equal(seat({ reclaimed_at: `${AS_OF}T09:00:00Z` }).section, "reclaimed"));
+  test("reclaimed beats nudged", () =>
+    assert.equal(seat({ reclaimed_at: AS_OF, last_nudged_at: ago(3) }).section, "reclaimed"));
+  test("reclaimed beats active", () =>
+    assert.equal(seat({ reclaimed_at: AS_OF, activity: [prompt(1), prompt(2), prompt(3), prompt(4)] }).section, "reclaimed"));
+  test("reclaimed beats excluded", () => assert.equal(seat({ reclaimed_at: AS_OF, on_leave: true }).section, "reclaimed"));
+  test("days since nudge counts to `today`, buckets stay at asOf", () => {
+    const later = new Date((asOfDay + 3) * 86_400_000).toISOString().slice(0, 10);
+    const s = evaluateSeat({ ...base, last_nudged_at: AS_OF, activity: [prompt(1)] }, AS_OF, later);
+    assert.equal(s.days_since_nudge, 3);
+    assert.equal(s.bucket, "rarely_used");
+    assert.equal(s.active_days_30d, 1);
+  });
+  test("nudge later than the snapshot date → 0 days, never negative", () => {
+    const later = new Date((asOfDay + 2) * 86_400_000).toISOString().slice(0, 10);
+    assert.equal(evaluateSeat({ ...base, last_nudged_at: later }, AS_OF, later).days_since_nudge, 0);
+  });
+  test("invalid today throws", () => assert.throws(() => evaluateSeat(base, AS_OF, "nope")));
+  test("daysSinceNudge", () => {
+    assert.equal(daysSinceNudge(`${ago(4)}T23:00:00Z`, AS_OF), 4);
+    assert.equal(daysSinceNudge(null, AS_OF), null);
+    assert.equal(daysSinceNudge("garbage", AS_OF), null);
+  });
+  test("todayIso is UTC YYYY-MM-DD", () => assert.equal(todayIso(new Date("2026-12-14T23:59:00Z")), "2026-12-14"));
+});
+
 describe("evaluateSeat: guards", () => {
   test("invalid asOf throws", () => assert.throws(() => evaluateSeat(base, "not-a-date")));
   test("unknown vendor is flagged, not thrown", () =>
@@ -241,5 +270,11 @@ describe("summarize", () => {
     assert.equal(s.excluded, 1);
     assert.equal(s.nudged, 1);
     assert.equal(s.reclaimable_monthly_usd, 120);
+  });
+  test("reclaimed seats leave every count and the $", () => {
+    const s = summarize([seat({ seat_id: "a" }), seat({ seat_id: "r", reclaimed_at: AS_OF, monthly_cost_usd: 60 })], AS_OF);
+    assert.equal(s.total_seats, 1);
+    assert.equal(s.unused, 1);
+    assert.equal(s.reclaimable_monthly_usd, 30);
   });
 });

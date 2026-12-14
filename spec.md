@@ -32,9 +32,9 @@ The prototype gives her one homepage that shows which seats are worth taking bac
 
 | Slice | Goal | Status |
 |---|---|---|
-| **A** | Sample data: 50 seats, messy on purpose, covering every case | Prompt ready (below) |
-| **B** | Local build: complete UI on the sample data | Prompt to be written after A |
-| **C** | Deploy, with Nudge/Reclaim actions saved | Prompt to be written after B |
+| **A** | Sample data: 50 seats, messy on purpose, covering every case | Built |
+| **B** | Local build: complete UI on the sample data | Built |
+| **C** | Deploy, with Nudge/Reclaim actions saved | Built and deployed |
 
 ---
 
@@ -172,7 +172,14 @@ Slice A gave us `public.seats` in Supabase: 50 seats already bucketed by `lib/se
 
 ## Slice C — Deploy, with actions saved
 
-_Status: prompt drafted, waiting for approval._
+_Status: built and deployed 2026-12-14. Approved with Vercel Authentication, real-date nudge ageing, and the `seat_actions` log._
+
+**Build notes**
+- Vercel's "standard" protection left the main production URL (`seat-reclaim-live-session.vercel.app`) **open to anyone**. Protection is now set to **all deployments**, and a signed-out request is redirected to the Vercel login.
+- Undo on a seat whose reclaim never saved is a harmless no-op, so a slow network can't lose a seat.
+- If the log write fails, the seat change is reverted, so `seats` and `seat_actions` never disagree.
+- Save errors appear in the fixed bottom bar next to Undo, so Maya sees them wherever she has scrolled.
+- Nudge age is counted in UTC days.
 
 ### Context
 Slice B gave Maya a complete homepage, but Nudge and Reclaim are lost on refresh and it only runs on a laptop. Slice C makes her actions stick and puts the page on a URL she can open on her phone. The Vercel project `seat-reclaim-live-session` is already linked, and Supabase already holds the 50 seats. Once it's deployed, a public URL with a working Reclaim button is a real risk, so access must be protected.

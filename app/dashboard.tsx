@@ -14,10 +14,13 @@ import {
   otherSeatsLabel,
   reclaim,
   reclaimPrompt,
+  replaceSeat,
   undoReclaim,
   type BucketFilter,
   type UiSeat,
 } from "@/lib/dashboard.ts";
+import { saveFailedMessage, type SeatAction } from "@/lib/seat-actions.ts";
+import { saveAction } from "./actions.ts";
 
 const UNDO_MS = 5000;
 
@@ -29,6 +32,7 @@ export function Dashboard({ initialSeats, asOf }: { initialSeats: UiSeat[]; asOf
   const [confirming, setConfirming] = useState<UiSeat | null>(null);
   const [undo, setUndo] = useState<Removed | null>(null);
   const [announcement, setAnnouncement] = useState("");
+  const [error, setError] = useState("");
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   const view = useMemo(() => buildView(seats, filter), [seats, filter]);
@@ -48,27 +52,57 @@ export function Dashboard({ initialSeats, asOf }: { initialSeats: UiSeat[]; asOf
     return () => clearTimeout(t);
   }, [undo]);
 
+  /** Saves on the server. The screen has already changed; on failure, `rollback` puts it back. */
+  async function save(seat: UiSeat, action: SeatAction, rollback: () => void, onSaved?: (saved: UiSeat) => void) {
+    let ok = false;
+    try {
+      const result = await saveAction(seat.seat_id, action);
+      ok = result.ok;
+      if (result.ok) onSaved?.(result.seat);
+    } catch {
+      ok = false; // network down or the server didn't answer
+    }
+    if (!ok) {
+      rollback();
+      setError(saveFailedMessage(action, seat.person_name));
+    }
+  }
+
   function onNudge(seat: UiSeat) {
+    setError("");
     setSeats((s) => nudge(s, seat.seat_id));
     setAnnouncement(`Nudged ${seat.person_name}. Their ${VENDOR_LABEL[seat.vendor]} seat moved to Nudged.`);
+    void save(
+      seat,
+      "nudge",
+      () => setSeats((s) => replaceSeat(s, seat)),
+      (saved) => setSeats((s) => replaceSeat(s, saved)),
+    );
   }
 
   function onConfirmReclaim() {
     if (!confirming) return;
     const { seats: next, removed } = reclaim(seats, confirming.seat_id);
-    setSeats(next);
     setConfirming(null);
-    if (removed) {
-      setUndo(removed);
-      setAnnouncement(`Reclaimed ${VENDOR_LABEL[removed.seat.vendor]} seat from ${removed.seat.person_name}.`);
-    }
+    if (!removed) return;
+    setError("");
+    setSeats(next);
+    setUndo(removed);
+    setAnnouncement(`Reclaimed ${VENDOR_LABEL[removed.seat.vendor]} seat from ${removed.seat.person_name}.`);
+    void save(removed.seat, "reclaim", () => {
+      setSeats((s) => undoReclaim(s, removed));
+      setUndo((u) => (u?.seat.seat_id === removed.seat.seat_id ? null : u));
+    });
   }
 
   function onUndo() {
     if (!undo) return;
-    setSeats((s) => undoReclaim(s, undo));
-    setAnnouncement(`Undone. ${undo.seat.person_name}'s seat is back.`);
+    const restored = undo;
+    setError("");
+    setSeats((s) => undoReclaim(s, restored));
+    setAnnouncement(`Undone. ${restored.seat.person_name}'s seat is back.`);
     setUndo(null);
+    void save(restored.seat, "undo", () => setSeats((s) => reclaim(s, restored.seat.seat_id).seats));
   }
 
   const toggle = (b: Exclude<BucketFilter, null>) => setFilter((f) => (f === b ? null : b));
@@ -213,21 +247,38 @@ export function Dashboard({ initialSeats, asOf }: { initialSeats: UiSeat[]; asOf
         )}
       </dialog>
 
-      {/* Undo bar */}
-      {undo && (
-        <div className="fixed inset-x-0 bottom-0 z-10 p-3 sm:bottom-4 sm:left-1/2 sm:right-auto sm:w-[28rem] sm:-translate-x-1/2 sm:p-0">
-          <div className="flex items-center justify-between gap-3 rounded-lg bg-ink px-4 py-3 text-white shadow-lg">
-            <span className="text-sm">
-              Reclaimed {VENDOR_LABEL[undo.seat.vendor]} seat from {undo.seat.person_name}.
-            </span>
-            <button
-              type="button"
-              onClick={onUndo}
-              className="min-h-11 shrink-0 rounded-md px-3 font-semibold text-white underline underline-offset-2 hover:bg-white/10"
+      {/* Bottom bar: save errors and Undo, always in view wherever Maya has scrolled. */}
+      {(undo || error) && (
+        <div className="fixed inset-x-0 bottom-0 z-10 flex flex-col gap-2 p-3 sm:bottom-4 sm:left-1/2 sm:right-auto sm:w-[28rem] sm:-translate-x-1/2 sm:p-0">
+          {error && (
+            <div
+              role="alert"
+              className="flex items-center justify-between gap-3 rounded-lg border border-[#b42318] bg-[#fef3f2] px-4 py-3 text-[#7a271a] shadow-lg"
             >
-              Undo
-            </button>
-          </div>
+              <span className="text-sm">{error}</span>
+              <button
+                type="button"
+                onClick={() => setError("")}
+                className="min-h-11 shrink-0 rounded-md px-3 font-semibold underline underline-offset-2 hover:bg-[#b42318]/10"
+              >
+                Dismiss
+              </button>
+            </div>
+          )}
+          {undo && (
+            <div className="flex items-center justify-between gap-3 rounded-lg bg-ink px-4 py-3 text-white shadow-lg">
+              <span className="text-sm">
+                Reclaimed {VENDOR_LABEL[undo.seat.vendor]} seat from {undo.seat.person_name}.
+              </span>
+              <button
+                type="button"
+                onClick={onUndo}
+                className="min-h-11 shrink-0 rounded-md px-3 font-semibold text-white underline underline-offset-2 hover:bg-white/10"
+              >
+                Undo
+              </button>
+            </div>
+          )}
         </div>
       )}
 
